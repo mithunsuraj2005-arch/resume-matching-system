@@ -1,0 +1,503 @@
+/* =========================================================
+   RESUME MATCHING SYSTEM - MODERN THEME
+   ========================================================= */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+
+    min-height: 100vh;
+
+    color: #1e293b;
+
+    background:
+        radial-gradient(
+            circle at 10% 20%,
+            rgba(99, 102, 241, 0.25),
+            transparent 30%
+        ),
+        radial-gradient(
+            circle at 90% 80%,
+            rgba(139, 92, 246, 0.22),
+            transparent 30%
+        ),
+        linear-gradient(
+            135deg,
+            #eef2ff,
+            #f8fafc,
+            #f5f3ff
+        );
+
+    padding: 40px 20px;
+}
+
+
+/* =========================================================
+   MAIN CONTAINER
+   ========================================================= */
+
+.container {
+    width: 100%;
+    max-width: 1100px;
+
+    margin: auto;
+}
+
+
+/* =========================================================
+   HEADER
+   ========================================================= */
+
+.header {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.header h1 {
+    font-size: 42px;
+
+    background:linear-gradient(
+            90deg,
+            #2563eb,
+            #7c3aed
+        );
+     
+
+  
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+    margin-bottom: 10px;
+}
+
+.header p {
+    color: #64748b;
+    font-size: 17px;
+}
+
+
+/* =========================================================
+   CARD
+   ========================================================= */
+
+.card {
+    background: rgba(255, 255, 255, 0.88);
+
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+
+    border: 1px solid rgba(255, 255, 255, 0.7);
+
+    border-radius: 20px;
+
+    padding: 30px;
+
+    margin-bottom: 25px;
+
+    box-shadow:
+        0 15px 40px rgba(30, 41, 59, 0.08);
+
+    transition: 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 20px 50px rgba(30, 41, 59, 0.13);
+}
+
+
+/* =========================================================
+   HEADINGS
+   ========================================================= */
+
+.card h2 {
+    font-size: 25px;
+
+    color: #172554;
+
+    margin-bottom: 20px;
+}
+
+.card h2::before {
+    content: "";
+
+    display: inline-block;
+
+    width: 5px;
+    height: 25px;
+
+    background:
+        linear-gradient(
+            #2563eb,
+            #7c3aed
+        );
+
+    border-radius: 10px;
+
+    margin-right: 10px;
+
+    vertical-align: middle;
+}
+
+
+/* =========================================================
+   JOB DESCRIPTION
+   ========================================================= */
+
+textarea {
+    width: 100%;
+
+    min-height: 180px;
+
+    resize: vertical;
+
+    padding: 18px;
+
+    border: 2px solid #e2e8f0;
+
+    border-radius: 14px;
+
+    font-size: 16px;
+
+    line-height: 1.6;
+
+    color: #1e293b;
+
+    background: #ffffff;
+
+    outline: none;
+
+    transition: 0.3s ease;
+}
+
+textarea:focus {
+    border-color: #6366f1;
+
+    box-shadow:
+        0 0 0 4px rgba(99, 102, 241, 0.12);
+}
+
+textarea::placeholder {
+    color: #94a3b8;
+}
+
+
+/* =========================================================
+   BUTTON
+   ========================================================= */
+
+button {
+    border: none;
+
+    margin-top: 18px;
+
+    padding: 14px 25px;
+
+    border-radius: 12px;
+
+    font-size: 16px;
+
+    font-weight: 600;
+
+    color: white;
+
+    cursor: pointer;
+
+    background:
+        linear-gradient(
+            135deg,
+            #2563eb,
+            #7c3aed
+        );
+
+    box-shadow:
+        0 8px 20px rgba(79, 70, 229, 0.25);
+
+    transition: 0.3s ease;
+}
+
+button:hover {
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 12px 25px rgba(79, 70, 229, 0.35);
+}
+
+button:active {
+    transform: translateY(0);
+}
+
+
+/* =========================================================
+   MATCHING RESULTS
+   ========================================================= */
+
+#results {
+    margin-top: 10px;
+}
+
+
+/* =========================================================
+   RESULT SUMMARY
+   ========================================================= */
+
+#results > p {
+    margin-bottom: 15px;
+
+    color: #475569;
+
+    font-size: 15px;
+}
+
+#results > p strong {
+    color: #4f46e5;
+}
+
+
+/* =========================================================
+   CANDIDATE CARD
+   ========================================================= */
+
+.candidate {
+    position: relative;
+
+    background: #ffffff;
+
+    border: 1px solid #e2e8f0;
+
+    border-left: 5px solid #6366f1;
+
+    border-radius: 16px;
+
+    padding: 22px;
+
+    margin-bottom: 18px;
+
+    box-shadow:
+        0 8px 25px rgba(15, 23, 42, 0.06);
+
+    transition: 0.3s ease;
+}
+
+.candidate:hover {
+    transform: translateX(5px);
+
+    border-left-color: #7c3aed;
+
+    box-shadow:
+        0 12px 30px rgba(79, 70, 229, 0.12);
+}
+
+
+/* =========================================================
+   CANDIDATE NAME
+   ========================================================= */
+
+.candidate h3 {
+    font-size: 21px;
+
+    color: #172554;
+
+    margin-bottom: 12px;
+}
+
+
+/* =========================================================
+   MATCH SCORE
+   ========================================================= */
+
+.score {
+    display: inline-block;
+
+    padding: 8px 14px;
+
+    border-radius: 20px;
+
+    color: #166534;
+
+    background: #dcfce7;
+
+    font-weight: bold;
+
+    font-size: 14px;
+
+    margin-bottom: 15px;
+}
+
+
+/* =========================================================
+   CANDIDATE INFORMATION
+   ========================================================= */
+
+.candidate p {
+    margin: 8px 0;
+
+    color: #475569;
+
+    line-height: 1.5;
+}
+
+.candidate strong {
+    color: #1e293b;
+}
+
+
+/* =========================================================
+   SKILLS
+   ========================================================= */
+
+.skills {
+    padding: 10px 12px;
+
+    border-radius: 10px;
+
+    background: #f8fafc;
+}
+
+
+/* =========================================================
+   MATCHED SKILLS
+   ========================================================= */
+
+.matched {
+    padding: 12px;
+
+    border-radius: 10px;
+
+    background: #eef2ff;
+
+    color: #4338ca !important;
+
+    border: 1px solid #c7d2fe;
+}
+
+
+/* =========================================================
+   ERROR MESSAGE
+   ========================================================= */
+
+.error {
+    padding: 14px 16px;
+
+    border-radius: 10px;
+
+    color: #b91c1c !important;
+
+    background: #fee2e2;
+
+    border: 1px solid #fecaca;
+}
+
+
+/* =========================================================
+   SUCCESS MESSAGE
+   ========================================================= */
+
+.success {
+    padding: 14px 16px;
+
+    border-radius: 10px;
+
+    color: #166534;
+
+    background: #dcfce7;
+
+    border: 1px solid #bbf7d0;
+}
+
+
+/* =========================================================
+   RESPONSIVE - TABLET
+   ========================================================= */
+
+@media (max-width: 768px) {
+
+    body {
+        padding: 25px 15px;
+    }
+
+    .header h1 {
+        font-size: 32px;
+    }
+
+    .header p {
+        font-size: 15px;
+    }
+
+    .card {
+        padding: 22px;
+        border-radius: 16px;
+    }
+
+    .card h2 {
+        font-size: 22px;
+    }
+
+    textarea {
+        min-height: 160px;
+    }
+}
+
+
+/* =========================================================
+   RESPONSIVE - MOBILE
+   ========================================================= */
+
+@media (max-width: 480px) {
+
+    body {
+        padding: 18px 10px;
+    }
+
+    .header {
+        margin-bottom: 25px;
+    }
+
+    .header h1 {
+        font-size: 27px;
+    }
+
+    .header p {
+        font-size: 14px;
+    }
+
+    .card {
+        padding: 18px;
+        border-radius: 14px;
+    }
+
+    .card h2 {
+        font-size: 20px;
+    }
+
+    textarea {
+        min-height: 150px;
+
+        font-size: 14px;
+    }
+
+    button {
+        width: 100%;
+
+        padding: 14px;
+    }
+
+    .candidate {
+        padding: 17px;
+    }
+
+    .candidate h3 {
+        font-size: 18px;
+    }
+
+    .score {
+        font-size: 13px;
+    }
+}

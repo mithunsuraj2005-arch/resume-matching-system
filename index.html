@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Resume Matching System</title>
+
+    <link rel="stylesheet"
+          href="style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Resume Matching System</h1>
+
+    <p class="subtitle">
+        Upload resumes and find the best candidates for a job.
+    </p>
+
+
+    
+
+
+    <!-- Job Description -->
+
+    <div class="card">
+
+        <h2>Enter Job Description</h2>
+
+        <textarea
+            id="jobDescription"
+            placeholder="Example: We are looking for a PHP developer with MySQL, REST API, JavaScript and 2 years experience."
+        ></textarea>
+
+        <button
+            onclick="findMatches()">
+            Find Matching Resumes
+        </button>
+
+    </div>
+
+
+    <!-- Results -->
+
+    <div class="card">
+
+        <h2>Matching Resumes</h2>
+
+        <div id="results">
+
+            <p>
+                Enter a job description and click
+                "Find Matching Resumes".
+            </p>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
